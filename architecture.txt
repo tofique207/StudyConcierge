@@ -1,0 +1,23 @@
+StudyConciergeAgent NotebookLM submission structure
+
+app/
+  agent.py              # Main agent: classification, routing, summarization, step extraction
+  networking.py         # Network client interface and default Requests-based implementation
+  __init__.py           # Flask app factory (light web scaffold)
+  routes.py             # Flask route using StudyConciergeAgent
+
+tests/
+  test_agent.py
+  test_agent_testmode.py
+  test_network_injection.py
+  test_agent_snippet_selection.py
+  test_agent_web_search_snippets.py
+  test_agent_http_mock.py
+  test_agent_live_network.py  # Optional live tests depending on env var
+  final_test_suite.py         # Orchestrated deterministic test suite
+
+README.md                # Project overview, design notes, instructions
+requirements.txt         # Python dependencies
+
+Notes:
+- The submission intentionally omits heavy assets and CI configs. Live tests require env vars (RUN_LIVE_TESTS and API keys) and are skipped by default.
